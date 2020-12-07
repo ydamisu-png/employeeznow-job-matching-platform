@@ -1,10 +1,9 @@
 import React, { useState, useEffect } from "react";
-import { Container, Paper, Box, requirePropFactory, } from "@material-ui/core";
+import { Container, Paper, Box } from "@material-ui/core";
 import { StripeProvider, Elements } from 'react-stripe-elements';
 import { makeStyles } from '@material-ui/core/styles';
 import PaymentForm from './form/PaymentForm';
-import * as dotenv from 'dotenv'; 
-import Stepper from './Stepper'
+
 const useStyles = makeStyles(() => ({
   boxWrapper: {
     marginBottom: "55px",
@@ -13,7 +12,6 @@ const useStyles = makeStyles(() => ({
   container: {
     position: "relative",
     zIndex: "1100",
-    paddingTop: "95px",
     maxWidth: '600px',
     marginBottom: "45px",
   }
